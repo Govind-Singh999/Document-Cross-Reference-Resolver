@@ -1,0 +1,16 @@
+{
+  "anchors": 2,
+  "resolved": 2,
+  "missing": [
+    [
+      "intro",
+      "missing"
+    ]
+  ],
+  "self_links": [
+    "methods"
+  ],
+  "unreferenced": [
+    "intro"
+  ]
+}

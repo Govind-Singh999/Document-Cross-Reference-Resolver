@@ -1,0 +1,17 @@
+{
+  "sections": [
+    {
+      "id": "intro",
+      "references": [
+        "methods",
+        "missing"
+      ]
+    },
+    {
+      "id": "methods",
+      "references": [
+        "methods"
+      ]
+    }
+  ]
+}
